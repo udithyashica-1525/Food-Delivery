@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Jardin de l' Yummy </title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Le Jardin de l' Yummy</h1>
+        <form class="login-form" action="/login" method="post">
+            <input type="text" class="user name-input" placeholder="User Name" required>
+            <input type="password" class="password-input" placeholder="Password" required>
+            <button type="submit" class="login-button">Login</button>
+        </form>
+    </header>
+    <main>
+        <section id="menu">
+            <h2>Menu</h2>
+            <div class="menu-container">
+                <div class="menu-item" data-id="1" data-name="Pasta" data-price="Rs.110">
+                    <img src="https://tse3.mm.bing.net/th?id=OIP.Fuha7bjqXYrhCdkTr1HVbAHaEo&pid=Api&P=0&h=220" alt="Pasta" class="menu-image">
+                    <h3>Pasta</h3>
+                    <p>Price: ₹ 110</p>
+                    <p>A saucy pasta is here. Grab it now!</p>
+                    <button class="order now-button">Order now</button>
+                </div>
+                <div class="menu-item" data-id="2" data-name="Atho" data-price="Rs.99">
+                    <img src="https://tse4.mm.bing.net/th?id=OIP.ujTDHIAWU2aGdzKMixE6AAHaE8&pid=Api&P=0&h=220" alt="Atho" class="menu-image">
+                    <h3>Atho</h3>
+                    <p>Price: ₹ 99</p>
+                    <p>A combo of both veg and non-veg delicious atho is here!</p>
+                    <button class="order now-button">Order now</button>
+                </div>
+                <div class="menu-item" data-id="3" data-name="Chicken Biriyani" data-price="Rs.120">
+                    <img src="https://img-global.cpcdn.com/recipes/820835f1fecbb28c/680x482cq70/guntur-chilli-chicken-biryani-recipe-main-photo.jpg" alt="Chicken Biriyani" class="menu-image">
+                    <h3>Chicken Biriyani</h3>
+                    <p>Price: ₹ 120</p>
+                    <p>A very tasty and delicious chicken biriyani is here!</p>
+                    <button class="order now-button">Order now</button>
+                </div>
+                <div class="menu-item" data-id="4" data-name="Dosai" data-price="Rs.40">
+                    <img src="https://swarajya.gumlet.io/swarajya/2016-03/a1431a1b-fd5e-4ec8-ae83-95753bb4c2bd/dosa.jpg?w=610&q=50&compress=true&format=auto" alt="Dosai" class="menu-image">
+                    <h3>Dosai</h3>
+                    <p>Price: ₹ 40</p>
+                    <p>A very tasty crunchy dosa is here!</p>
+                    <button class="order now-button">Order now</button>
+                </div>
+                <div class="menu-item" data-id="5" data-name="Idly" data-price="Rs.30">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwRb81_Du_jliLYDsu_qU2UpGWbklDno0kBA&s" alt="Idly" class="menu-image">
+                    <h3>Idly</h3>
+                    <p>Price: ₹ 30</p>
+                    <p>A soft Idly is here!</p>
+                    <button class="order now-button">Order now</button>
+                </div>
+                <div class="menu-item" data-id="6" data-name="Grill Chicken" data-price="Rs.340">
+                    <img src="https://www.simplyrecipes.com/thmb/7KwExJ0ZbVEmlxBaMsgmrBTi9M4=/4667x3111/filters:no_upscale():max_bytes(150000):strip_icc()/Simply-Recipes-Grilled-BBQ-Chicken-LEAD-10-03fd9892eaae4ce1a8a3f4c949657cfd.jpg" alt="Grill Chicken" class="menu-image">
+                    <h3>Grill Chicken</h3>
+                    <p>Price: ₹ 140</p>
+                    <p>A spicy grill chicken is here!</p>
+                    <button class="order now-button">Order now</button>
+                </div>
+                <div class="menu-item" data-id="7" data-name="Naan" data-price="Rs.70">
+                    <img src="https://tse1.mm.bing.net/th?id=OIP.NhiNjo7O-2GQq1MJ6-0EnwHaEK&pid=Api&P=0&h=220" alt="Naan" class="menu-image">
+                    <h3>Naan</h3>
+                    <p>Price: ₹ 70</p>
+                    <p>A soft Naan is here!</p>
+                    <button class="order now-button">Order now</button>
+                </div>
+                <div class="menu-item" data-id="8" data-name="Kizhi parotta" data-price="Rs.140">
+                    <img src="https://1.bp.blogspot.com/-E9t7CW-mVnc/Xx23p8Gkq1I/AAAAAAABSrM/gdOwdhI-I982Lm4c8c_R7e3cKjNFGoWqQCLcBGAsYHQ/s2048/20200614113606_IMG_8354-01-01.jpeg" alt="kizhi parotta" class="menu-image">
+                    <h3>Kizhi parotta</h3>
+                    <p>Price: ₹ 240</p>
+                    <p>A spicy Kizhi parotta is here!</p>
+                    <button class="order now-button">Order now</button>
+                </div>
+                <div class="menu-item" data-id="9" data-name="Aappam" data-price="Rs.160">
+                    <img src="https://tse2.mm.bing.net/th?id=OIP.vd2yfPOhtnoC3RO3IIMV1QHaDf&pid=Api&P=0&h=220" alt="Aappam" class="menu-image">
+                    <h3>Aappam</h3>
+                    <p>Price: ₹ 160</p>
+                    <p>A soft Aappam is here!</p>
+                    <button class="order now-button">Order now</button>
+                </div>
+                <div class="menu-item" data-id="10" data-name="Goat leg Payya" data-price="Rs.140">
+                    <img src="https://i.ytimg.com/vi/9hmtkYgD4ss/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDdnOzXIkZEjQEieMrpOMgLcvHJyQ" alt="Goat leg payya" class="menu-image">
+                    <h3>Goat Leg Payya</h3>
+                    <p>Price: ₹ 140</p>
+                    <p>A spicy Payya is here!</p>
+                    <button class="order now-button">Order now</button>
+                </div>
+                <div class="menu-item" data-id="11" data-name="Meals" data-price="Rs.200">
+                <img src="https://i0.wp.com/blog.bigbasket.com/wp-content/uploads/2023/04/South-Indian-main_584509564.jpeg?w=2600&ssl=1" alt="Meals" class="menu-image">
+                    <h3>Meals</h3>
+                    <p>Price: ₹ 200</p>
+                    <p>A Meals is here!</p>
+                    <button class="order now-button">Order now</button>
+                </div>
+                <div class="menu-item" data-id="12" data-name="Fresh Juice" data-price="Rs.60">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXw1rJPgrHRXhKjPYX1SIE9N_smdVkcTKw5w&s" alt="Fresh Juice" class="menu-image">
+                    <h3>Fresh Juice</h3>
+                    <p>Price: ₹ 60</p>
+                    <p>A tasty fresh juice with fresh fruits is here!</p>
+                    <button class="order now-button">Order now</button>
+                </div>
+            </div>
+            <div id="orderModal" class="modal">
+                <div class="modal-content">
+                    <span class="close">&times;</span>
+                    <h2>Order Details</h2>
+                    <p id="orderItem"></p>
+                    <p id="orderPrice"></p>
+        
+                    <label for="location">Location:</label>
+                    <input type="text" id="location" placeholder="Enter your location" required><br><br>
+        
+                    <label for="mobile">Mobile Number:</label>
+                    <input type="tel" id="mobile" placeholder="Enter your mobile number" required><br><br>
+        
+                    <button id="makePaymentButton">Make Payment</button>
+
+            <div id="paymentOptions" style="display:none;">
+                <h3>Select Payment Method:</h3>
+                <label>
+                    <input type="radio" name="paymentMethod" value="UPI"> UPI
+                </label><br>
+                <label>
+                    <input type="radio" name="paymentMethod" value="Cash"> Cash on Delivery
+                </label><br>
+                <button id="confirmOrderButton">Confirm Order</button>
+            </div>
+        </div>
+    </div>    
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
